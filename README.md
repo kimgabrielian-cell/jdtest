@@ -36,7 +36,9 @@ zusätzlichen Direktiven eintragen:
 ## Anpassen
 
 - Screenshots: Dateien in `bilder/` durch neue mit gleichem Namen ersetzen
-  (540 x 1174 Pixel, JPEG).
+  (540 x 1174 Pixel, JPEG). Alle Bilder sind dunkel, außer `menu-hell.jpg`
+  (Kopfbereich bei heller Systemeinstellung) und `lesemodus-hell.jpg`
+  (Abschnitt "Hell oder dunkel").
 - App-Icon: `bilder/icon-64.png` und `bilder/icon-180.png` sind aus einem
   Screenshot ausgeschnitten. Besser durch Exporte des Original-Icons ersetzen.
 - Kartenzahlen und App-Store-Link: `index.html`
