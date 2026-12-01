@@ -3,60 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JuraDeck – Lernkarten-App für das deutsche Recht</title>
-<meta name="description" content="JuraDeck: Definitionen, Schemata und Erklärungen für Zivilrecht, Strafrecht und Öffentliches Recht als Lernkarten. Ohne Konto, ohne Werbung, ohne Tracking.">
-<meta property="og:title" content="JuraDeck – Lernkarten-App für das deutsche Recht">
-<meta property="og:description" content="JuraDeck: Definitionen, Schemata und Erklärungen für Zivilrecht, Strafrecht und Öffentliches Recht als Lernkarten. Ohne Konto, ohne Werbung, ohne Tracking.">
+<title>JuraDeck – Lernkarten-App für das Staatsexamen</title>
+<meta name="description" content="JuraDeck: Definitionen und Schemata für Zivilrecht, Strafrecht und Öffentliches Recht als Lernkarten, mit verlinkten Gesetzestexten. Ohne Konto, ohne Werbung, ohne Tracking.">
+<meta property="og:title" content="JuraDeck – Lernkarten-App für das Staatsexamen">
+<meta property="og:description" content="JuraDeck: Definitionen und Schemata für Zivilrecht, Strafrecht und Öffentliches Recht als Lernkarten, mit verlinkten Gesetzestexten. Ohne Konto, ohne Werbung, ohne Tracking.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#14213d">
-<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eaf2fd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1526" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="./bilder/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="./bilder/icon-180.png">
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="./"><img src="./favicon.svg" alt="" width="28" height="28"><span>JuraDeck</span></a>
-    <nav aria-label="Hauptnavigation"><a href="./#funktionen">Funktionen</a><a href="./#premium">Premium</a><a href="./#faq">FAQ</a><a href="./kontakt/">Kontakt</a></nav>
+    <a class="brand" href="./"><img src="./bilder/icon-64.png" alt="" width="32" height="32"><span>JuraDeck</span></a>
+    <nav aria-label="Hauptnavigation"><a href="./#lernmodi">Lernmodi</a><a href="./#funktionen">Funktionen</a><a href="./#premium">Premium</a><a href="./#faq">FAQ</a><a href="./kontakt/">Kontakt</a></nav>
   </div>
 </header>
 <main id="inhalt">
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Lernkarten-App für das deutsche Recht</p>
+      <p class="eyebrow">Dein Weg zum Staatsexamen</p>
       <h1>Definitionen und Schemata, die sitzen.</h1>
-      <p class="lead">JuraDeck bringt Zivilrecht, Strafrecht und Öffentliches Recht auf über 5.000 Lernkarten – mit Wiederholungsintervallen, Gesetzestexten, Lernkalender und Statistik. Ohne Konto, ohne Werbung, ohne Tracking.</p>
+      <p class="lead">JuraDeck ist die Lernkarten-App für Zivilrecht, Strafrecht und Öffentliches Recht – mit drei Lernmodi, verlinkten Gesetzestexten, Lernkalender und Statistik. Ohne Konto, ohne Werbung, ohne Tracking.</p>
+      <ul class="stats">
+        <li><strong>2.523</strong> Definitionen</li>
+        <li><strong>455</strong> Schemata</li>
+        <li><strong>3</strong> Rechtsgebiete</li>
+      </ul>
       <div class="cta">
-        <!-- Nach dem Release: das span durch <a class="btn primary" href="https://apps.apple.com/de/app/DEINE-ID">Im App Store laden</a> ersetzen -->
+        <!-- Nach dem Release: das span durch den offiziellen App-Store-Badge von Apple mit Link zur App ersetzen -->
         <span class="btn primary is-static">Bald im App Store</span>
-        <a class="btn" href="#funktionen">Funktionen ansehen</a>
+        <a class="btn" href="#lernmodi">So lernst du mit JuraDeck</a>
       </div>
       <p class="hint">Für iPhone. Ein Teil der Inhalte ist kostenlos nutzbar.</p>
     </div>
-    <div class="card-demo" aria-label="Beispielkarte">
-      <div class="flash back"></div>
-      <div class="flash">
-        <p class="tag">Strafrecht · § 242 StGB</p>
-        <p class="q">Wegnahme</p>
-        <hr>
-        <p class="a">Bruch fremden und Begründung neuen, nicht notwendigerweise tätereigenen Gewahrsams.</p>
-        <div class="rate"><span>Falsch</span><span>Teilweise</span><span>Richtig</span></div>
-      </div>
-      <p class="demo-note">Beispielkarte</p>
+    <div class="hero-phone">
+      <picture>
+        <source srcset="./bilder/menu-dunkel.jpg" media="(prefers-color-scheme: dark)">
+        <img class="phone" src="./bilder/menu-hell.jpg" alt="Hauptmenü von JuraDeck mit Lesemodus, Intensivmodus, Etappenmodus und Lexikon" width="540" height="1174">
+      </picture>
     </div>
   </div>
 </section>
 
+<section class="wrap section" id="lernmodi">
+  <p class="eyebrow">Lernen</p>
+  <h2>Drei Modi, ein Ziel: Langzeitgedächtnis</h2>
+  <p class="sub">Erst lesen, dann festigen, dann abfragen. Du entscheidest, wie du die Karten durcharbeitest.</p>
+  <div class="modes">
+    <figure><img class="phone" src="./bilder/lesemodus.jpg" alt="Lesemodus mit Lesefortschritt je Rechtsgebiet" width="540" height="1174" loading="lazy"><figcaption><h3>Lesemodus</h3><p>Reines Durcharbeiten durch Lesen: Definitionen, Schemata und Erläuterungen Karte für Karte, systematisch durch alle Rechtsgebiete.</p></figcaption></figure>
+    <figure><img class="phone" src="./bilder/etappen.jpg" alt="Etappenmodus mit den Stufen E0 bis E6" width="540" height="1174" loading="lazy"><figcaption><h3>Etappenmodus</h3><p>Das Prinzip der Karteikartenbox: Jede Karte startet auf Stufe E0 und steigt mit jeder sicheren Antwort auf, bis sie im Langzeitgedächtnis ankommt.</p></figcaption></figure>
+    <figure><img class="phone" src="./bilder/intensiv.jpg" alt="Intensivtraining mit SM-2 Spaced Repetition" width="540" height="1174" loading="lazy"><figcaption><h3>Intensivmodus</h3><p>Spaced Repetition nach dem SM-2-Algorithmus. Die Wiederholungsintervalle kannst du jederzeit anpassen.</p></figcaption></figure>
+  </div>
+</section>
+
+<section class="band-soft">
+  <div class="wrap section feature">
+    <div class="feature-text">
+      <p class="eyebrow">Karten und Gesetz</p>
+      <h2>Vom Kartentext direkt ins Gesetz</h2>
+      <p>Normverweise auf den Karten sind verlinkt. Ein Tipp öffnet die Vorschrift im Volltext, ohne dass du die Karte verlässt.</p>
+      <ul class="ticks">
+        <li>Gesetzestexte aus „Gesetze im Internet“, regelmäßig aktualisiert</li>
+        <li>Eigene Markierungen und Notizen an jeder Norm</li>
+        <li>PDF-Export von Gesetzesauszügen</li>
+        <li>Per Wischen zur nächsten Norm</li>
+      </ul>
+    </div>
+    <div class="feature-shots"><img class="phone" src="./bilder/karte.jpg" alt="Lernkarte zum Schuldverhältnis mit verlinkten Paragrafen" width="540" height="1174" loading="lazy"><img class="phone" src="./bilder/gesetz.jpg" alt="Gesetzesansicht von Paragraf 241 BGB mit Markieren und Notizen" width="540" height="1174" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="wrap section feature reverse">
+  <div class="feature-text">
+    <p class="eyebrow">Definitionen</p>
+    <h2>Sicher, unsicher oder falsch</h2>
+    <p>Im Etappenmodus bewertest du jede Karte selbst. Sichere Karten steigen eine Stufe auf und kommen in größeren Abständen wieder. Unsichere bleiben, wo sie sind.</p>
+    <p>Bei „Falsch“ schreibst du die Definition ab, bevor es weitergeht. Die App zeigt beim Tippen, was stimmt und was abweicht.</p>
+  </div>
+  <div class="feature-shots"><img class="phone" src="./bilder/session.jpg" alt="Definitionskarte mit den Bewertungen Falsch, Unsicher und Sicher" width="540" height="1174" loading="lazy"><img class="phone" src="./bilder/abschreiben.jpg" alt="Abschreiben einer Definition mit Fortschrittsanzeige" width="540" height="1174" loading="lazy"></div>
+</section>
+
+<section class="band-soft">
+  <div class="wrap section feature">
+    <div class="feature-text">
+      <p class="eyebrow">Schemata</p>
+      <h2>Prüfungsschemata aktiv aufbauen</h2>
+      <p>Statt Schemata nur zu lesen, bringst du die Gliederungspunkte selbst in die richtige Reihenfolge. Richtig sortiert steigt das Schema eine Stufe auf.</p>
+      <p>Im Lexikon schlägst du jedes Schema nach und öffnest zu den einzelnen Prüfungspunkten direkt die passende Definition.</p>
+    </div>
+    <div class="feature-shots"><img class="phone" src="./bilder/schema-sortieren.jpg" alt="Schema-Session: Gliederungspunkte in die richtige Reihenfolge bringen" width="540" height="1174" loading="lazy"><img class="phone" src="./bilder/lexikon-schema.jpg" alt="Schema im Lexikon mit Verweisen auf die Definitionen" width="540" height="1174" loading="lazy"></div>
+  </div>
+</section>
+
 <section class="wrap section" id="funktionen">
-  <h2>Was JuraDeck kann</h2>
+  <p class="eyebrow">Außerdem dabei</p>
+  <h2>Alles für die Examensvorbereitung an einem Ort</h2>
   <div class="grid">
-    <article><h3>Lernkarten</h3><p>Definitionen, Schemata und Erklärungen, die du lesen, abfragen und wiederholen kannst – in verschiedenen Lern- und Übungsmodi.</p></article>
-    <article><h3>Wiederholung mit System</h3><p>Du bewertest jede Antwort als richtig, teilweise richtig oder falsch. Daraus berechnet die App den nächsten Wiederholungstermin.</p></article>
-    <article><h3>Gesetzestexte</h3><p>Gesetze aus „Gesetze im Internet“ direkt in der App, regelmäßig aktualisiert. Mit eigenen Markierungen, Notizen und PDF-Export.</p></article>
+    <article><h3>Lexikon</h3><p>Alle Karten nachschlagen: nach Begriff, Teilrechtsgebiet oder Thema suchen und auf Wunsch nur Schemata anzeigen.</p></article>
+    <article><h3>Gesetze</h3><p>Gesetzestexte in der App lesen, markieren und mit eigenen Notizen versehen. Favoriten für Karten und Normen.</p></article>
     <article><h3>Lernkalender</h3><p>Lerneinheiten planen, Erinnerungen setzen und mit dem Lern-Timer konzentriert arbeiten.</p></article>
     <article><h3>Klausuren</h3><p>Punktzahl, Schwerpunkte und Korrekturbemerkungen festhalten und Fotos oder Scans deiner Klausuren ablegen.</p></article>
-    <article><h3>Lernstatistik</h3><p>Lerntage, Lernzeit, Wochenziel und Lernserie auf einen Blick. Dazu Lexikon und Favoriten.</p></article>
+    <article><h3>Statistik</h3><p>Lerntage, Lernzeit, Wochenziel und Lernserie auf einen Blick.</p></article>
+    <article><h3>Hell und dunkel</h3><p>Die App passt sich an: helle Darstellung für den Tag, dunkle für die späte Lerneinheit.</p></article>
   </div>
 </section>
 
@@ -74,6 +127,7 @@
 </section>
 
 <section class="wrap section" id="premium">
+  <p class="eyebrow">Premium</p>
   <h2>Kostenlos starten, mit Premium alles nutzen</h2>
   <div class="grid two">
     <article><h3>Einmalkauf</h3><p>Einmal zahlen und die Premium-Inhalte zeitlich unbefristet nutzen. Keine automatische Verlängerung, keine Folgekosten.</p></article>
@@ -86,10 +140,16 @@
   <h2>Häufige Fragen</h2>
   <details><summary>Brauche ich ein Benutzerkonto?</summary><p>Nein. Du kannst JuraDeck ohne Benutzerkonto und ohne Registrierung nutzen.</p></details>
   <details><summary>Funktioniert die App offline?</summary><p>Die Lernkarten kannst du offline nutzen. Für das erstmalige Laden und das Aktualisieren der Gesetzestexte sowie für Käufe ist eine Internetverbindung nötig.</p></details>
+  <details><summary>Womit fange ich an?</summary><p>Für den Einstieg in ein Thema eignet sich der Lesemodus. Zum Festigen und Abfragen nutzt du danach den Etappenmodus oder den Intensivmodus.</p></details>
   <details><summary>Wie kündige ich das Monatsabo?</summary><p>Über deinen Apple-Account: Einstellungen &gt; [dein Name] &gt; Abonnements &gt; JuraDeck &gt; Abo kündigen. Das Löschen der App beendet das Abo nicht.</p></details>
   <details><summary>Was passiert bei einem neuen Gerät?</summary><p>Dein Kauf ist an deinen Apple-Account gebunden; über „Wiederherstellen“ schaltest du Premium erneut frei. Lernfortschritt und eigene Inhalte liegen nur lokal auf dem Gerät und werden nicht synchronisiert. Sie lassen sich nur über ein Geräte-Backup übernehmen.</p></details>
   <details><summary>Ersetzt JuraDeck den Gesetzestext oder eine Rechtsberatung?</summary><p>Nein. Die Inhalte dienen ausschließlich Lern- und Ausbildungszwecken. Bei den Gesetzestexten ist allein die amtlich verkündete Fassung verbindlich.</p></details>
   <details><summary>Ich habe einen Fehler gefunden. Wohin damit?</summary><p>Schreib uns über das <a href="./kontakt/">Kontaktformular</a> oder an <a href="mailto:support@juradeck.de">support@juradeck.de</a>.</p></details>
+</section>
+
+<section class="wrap section final">
+  <h2>Bald im App Store</h2>
+  <p>JuraDeck erscheint für das iPhone. Fragen vorab? <a href="./kontakt/">Schreib uns.</a></p>
 </section>
 </main>
 <footer class="site-footer">

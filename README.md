@@ -5,18 +5,17 @@ Dieselben Dateien laufen als Vorschau auf GitHub Pages und später auf netcup.
 
 ## Vorschau auf GitHub Pages
 
-1. Alle Dateien dieses Ordners in die oberste Ebene eines Repositorys laden
-   (auch `.nojekyll` und `.htaccess`, die auf manchen Systemen unsichtbar sind).
+1. Alle Dateien und Ordner in die oberste Ebene eines Repositorys laden
+   (auch `.nojekyll` und `.htaccess`, die auf manchen Systemen unsichtbar sind,
+   und den Ordner `bilder`).
 2. Settings > Pages > Source: "Deploy from a branch", Branch `main`, Ordner `/ (root)`.
 3. Die Seite ist danach unter `https://BENUTZERNAME.github.io/REPONAME/` erreichbar.
 
 Einschränkungen der Vorschau:
 
 - Das Kontaktformular versendet nichts, weil GitHub Pages kein PHP ausführt.
-  Es zeigt stattdessen einen Hinweis.
 - `.htaccess` wird ignoriert (keine Sicherheits-Header).
-- Die 404-Seite ist nur ohne Unterordner in der Adresse richtig formatiert
-  (eigene Domain oder Repository `BENUTZERNAME.github.io`).
+- Die 404-Seite ist nur ohne Unterordner in der Adresse richtig formatiert.
 - Die Datenschutzerklärung nennt netcup als Hoster. Das stimmt erst nach dem Umzug.
 
 ## Live auf netcup (Standort Nürnberg)
@@ -27,8 +26,7 @@ Einschränkungen der Vorschau:
 3. Unter SSL/TLS-Zertifikate Let's Encrypt installieren und danach
    "Von HTTP auf HTTPS umleiten" einschalten.
 4. PHP muss für die Domain aktiv sein (PHP 7.4 oder neuer).
-5. Formular unter `/kontakt/` absenden und prüfen, ob die Mail ankommt
-   (auch im Spam-Ordner nachsehen).
+5. Formular unter `/kontakt/` absenden und prüfen, ob die Mail ankommt.
 
 Kommt keine Mail an, im Control Panel unter PHP-Einstellungen bei den
 zusätzlichen Direktiven eintragen:
@@ -37,6 +35,10 @@ zusätzlichen Direktiven eintragen:
 
 ## Anpassen
 
-- Empfänger und Absender: oben in `kontakt-senden.php`
-- App-Store-Link: Kommentar in `index.html`
+- Screenshots: Dateien in `bilder/` durch neue mit gleichem Namen ersetzen
+  (540 x 1174 Pixel, JPEG).
+- App-Icon: `bilder/icon-64.png` und `bilder/icon-180.png` sind aus einem
+  Screenshot ausgeschnitten. Besser durch Exporte des Original-Icons ersetzen.
+- Zahlen (Definitionen, Schemata) und App-Store-Link: `index.html`
+- Empfänger und Absender des Formulars: oben in `kontakt-senden.php`
 - Rechtstexte: `impressum/`, `datenschutz/`, `agb/`
