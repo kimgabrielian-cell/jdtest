@@ -39,6 +39,6 @@ zusätzlichen Direktiven eintragen:
   (540 x 1174 Pixel, JPEG).
 - App-Icon: `bilder/icon-64.png` und `bilder/icon-180.png` sind aus einem
   Screenshot ausgeschnitten. Besser durch Exporte des Original-Icons ersetzen.
-- Zahlen (Definitionen, Schemata) und App-Store-Link: `index.html`
+- Kartenzahlen und App-Store-Link: `index.html`
 - Empfänger und Absender des Formulars: oben in `kontakt-senden.php`
 - Rechtstexte: `impressum/`, `datenschutz/`, `agb/`
